@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+header{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    padding-inline: 30px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(255, 255, 255);
+    border-bottom: 1px solid black;
+    z-index: 1000;
+}
+
+header  ul{
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+}
+
+header  ul li a{
+    font-size: 18px;
+    text-decoration: none;
+    color: rgb(20, 20, 20);
+    position: relative;
+}
+
+header  ul li a:hover{
+    color: rgb(49, 49, 49);
+}
+
+header  ul li a:before{
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    border-radius: 20px;
+    background-color: rgb(20, 20, 20);
+    transition: all .42s ease;
+}
+
+header  ul li a:hover:before{
+    width: 100%;
+}
+
+header  .profile{
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(227, 227, 227);
+    border-radius: 50%;
+    background-color: #2D241E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+header  .profile:hover{
+    background-color: #42352d;
+
+}
